@@ -1,6 +1,6 @@
-import img2 from "../Assets/web3img.webp";
-import img3 from "../Assets/CodeX.webp";
-import img4 from "../Assets/VCEC.jpg";
+import img2 from "../assets/web3img.webp";
+import img3 from "../assets/CodeX.webp";
+import img4 from "../assets/VCEC.jpg";
 
 import { FaGithub } from "react-icons/fa";
 import Reveal from "../components/Reveal";

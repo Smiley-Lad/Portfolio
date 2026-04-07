@@ -1,4 +1,4 @@
-import img1 from "../Assets/img1.jpeg";
+import img1 from "../assets/img1.jpeg";
 import Reveal from "../components/Reveal";
 
 const About = () => {
